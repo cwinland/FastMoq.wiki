@@ -13,6 +13,7 @@
 - [Where do I setup my mocks? Constructor, SetupMocksAction, or test method?](#where-do-i-setup-my-mocks-constructor-setupmocksaction-or-test-method)
 - [Why is the constructor parameter null instead of containing a Mock?](#why-is-the-constructor-parameter-null-instead-of-containing-a-mock)
 - [The Mocks exist, but they are not setup while running in the constructor?](#the-mocks-exist-but-they-are-not-setup-while-running-in-the-constructor)
+- [I receive this error: System.MethodAccessException: Attempt by method 'Castle.Proxies.ApplicationDbContextProxy..ctor(Castle.DynamicProxy.IInterceptor[])' to access method](#i-receive-this-error-systemmethodaccessexception-attempt-by-method-castleproxiesapplicationdbcontextproxyctorcastledynamicproxyiinterceptor-to-access-method)
 
 ### More Information
 
@@ -155,6 +156,14 @@ protected override Action<Mocker> SetupMocksAction => m =>
         );
     });
 };
+```
+
+## I receive this error: System.MethodAccessException: Attempt by method 'Castle.Proxies.ApplicationDbContextProxy..ctor(Castle.DynamicProxy.IInterceptor[])' to access method
+
+Add the following InternalsVisibleTo line to the AssemblyInfo file.
+
+```c#
+[assembly: InternalsVisibleTo("DynamicProxyGenAssembly2")]
 ```
 
 ## Where can I find more documentation and support for FastMoq?
