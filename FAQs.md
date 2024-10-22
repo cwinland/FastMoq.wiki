@@ -175,4 +175,4 @@ To report a bug or request a feature, please visit the Issues section on our Git
 
 ## Is FastMoq open source?
 
-Yes, FastMoq is an open-source project. You can view, modify, and distribute the source code under the terms of the MIT license. For more details, refer to the LICENSE file (<https://raw.githubusercontent.com/cwinland/FastMoq/refs/heads/master/license.txt>).
+Yes, FastMoq is an open-source project. You can view, modify, and distribute the source code under the terms of the MIT license. For more details, refer to the [LICENSE file](https://github.com/cwinland/FastMoq?tab=MIT-1-ov-file#).
