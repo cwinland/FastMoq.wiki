@@ -59,7 +59,7 @@ Think of Mocks as they already exist. In general, you do not need to create Mock
 Mocks.GetMock<TInterface>();
 ```
 
-Mocks is the name of the property in ```MockerTestBase<T>``` for ```FastMoq.Mocker```.
+```Mocks``` (referenced above) is the name of the property in ```MockerTestBase<T>``` for ```FastMoq.Mocker```.
 
 ## Where do I setup my mocks? Constructor, SetupMocksAction, or test method?
 
