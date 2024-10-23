@@ -211,8 +211,8 @@ Methods:
 - ```CreateInstanceNonPublic``` creates an instance of a Type without the need of specifying the injected parameters.
 - ```GetDbContext``` gets the DbContext used in the tested component.
 - ```GetFileSystem```gets the file system used in the tested component.
-- ```GetHttpHandlerSetup```
-- ```GetMockDbContext```
+- ```GetHttpHandlerSetup``` assists in setting up HttpClient calls.
+- ```GetMockDbContext``` gets a Mock DbContext.
 - ```Initialize``` clears the mock and groups the mock into a callback method for easy setup.
 - ```CallMethod``` calls a method and injects mocks and parameters as required.
 
